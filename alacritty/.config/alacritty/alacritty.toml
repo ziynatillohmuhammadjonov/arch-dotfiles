@@ -1,0 +1,43 @@
+[window]
+opacity = 0.95
+startup_mode = "Maximized"
+padding = { x = 10, y = 10 }
+decorations = "Full"
+
+[scrolling]
+history = 10000
+
+[font]
+# Archda odatda bu shrift shunday nomlanadi
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+size = 11.0
+
+[colors.primary]
+background = "#1a1b26"
+foreground = "#a9b1d6"
+
+[colors.normal]
+black =   "#32344a"
+red =     "#f7768e"
+green =   "#9ece6a"
+yellow =  "#e0af68"
+blue =    "#7aa2f7"
+magenta = "#ad8ee6"
+cyan =    "#449dab"
+white =   "#787c99"
+
+[cursor]
+style = "Block"
+blink_interval = 500
+
+[env]
+TERM = "alacritty"
+
+# SHU YERGA E'TIBOR BERING: Linux uchun Shell sozlamasi
+[terminal.shell]
+program = "/bin/zsh"
+args = ["--login"]
+
+[general]
+working_directory = "/mnt/data/projects"
+
